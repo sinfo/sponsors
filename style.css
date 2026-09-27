@@ -165,8 +165,6 @@ input:-webkit-autofill:focus {
   display: inline-block;
   padding: 8px 30px;
   border-radius: 50px;
-  color: #ffffff;
-  background-color: var(--brand-blue);
   -webkit-transition: 0.3s;
   transition: 0.3s;
   border: none;
@@ -174,8 +172,21 @@ input:-webkit-autofill:focus {
   box-shadow: 2px 5px 20px -5px rgba(0, 0, 0, 0.1);
 }
 
+.button.blue,
+.button.blue:focus,
+.button.blue:active {
+  color: #ffffff;
+  background-color: var(--brand-blue);
+}
+
+.button.blue:hover {
+  background-color: #ffffff;
+  color: var(--brand-blue);
+}
+
 .button.white,
-.button:hover {
+.button.white:focus,
+.button.white:active {
   background-color: #ffffff;
   color: var(--brand-blue);
 }
@@ -675,6 +686,14 @@ input:-webkit-autofill:focus {
 
 .wh {
   color: white;
+}
+/* Keep anchor links white when placed inside white-text sections */
+.wh a {
+  color: #ffffff;
+}
+.wh a:hover,
+.wh a:focus {
+  color: #ffffff;
 }
 
 .price-area h2 {
