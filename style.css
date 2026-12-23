@@ -1197,7 +1197,7 @@ Safari problem fixe in home page
   top: 2em;
   left: -4em;
   color: #fff !important;
-  display: block;
+  display: none; /* invisible as default */
   position: absolute;
   text-align: center;
   text-decoration: none;
@@ -1211,6 +1211,11 @@ Safari problem fixe in home page
   -webkit-box-shadow: 0 0 0.5em rgba(0, 0, 0, 0.5);
   -webkit-transform: rotate(-45deg) scale(0.75, 1);
   z-index: 10;
+}
+
+/* display: block makes the element visible when last-opportunity-box is parent of .last_opportunity */
+.last-opportunity-box .last_opportunity {
+  display: block;
 }
 
 .only_n_left {
